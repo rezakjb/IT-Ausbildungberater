@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Willkommen | Reza Kajabi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #e9e9e9;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      color: #111;
+    }
+
+    .hero {
+      width: 100%;
+      max-width: 1300px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      align-items: center;
+      gap: 60px;
+    }
+
+    .hero-image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 560px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .hero-text h1 {
+      font-size: 7rem;
+      line-height: 0.95;
+      font-weight: 800;
+      margin-bottom: 40px;
+      color: #000;
+    }
+
+    .hero-text h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: #000;
+    }
+
+    .hero-text p {
+      font-size: 1.45rem;
+      line-height: 1.8;
+      font-weight: 300;
+      max-width: 560px;
+      margin-bottom: 40px;
+      color: #222;
+    }
+
+    .go-btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #111;
+      color: #fff;
+      padding: 18px 36px;
+      border-radius: 999px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .go-btn:hover {
+      background: #333;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 980px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+      }
+
+      .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-text h1 {
+        font-size: 4.5rem;
+      }
+
+      .hero-text h2 {
+        font-size: 1.8rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px;
+      }
+
+      .hero-image img {
+        max-width: 320px;
+      }
+
+      .hero-text h1 {
+        font-size: 3.2rem;
+      }
+
+      .hero-text p {
+        font-size: 1.1rem;
+      }
+
+      .go-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-image">
+      <img src="myphoto.jpg" alt="Reza Kajabi">
+    </div>
+
+    <div class="hero-text">
+      <h1>Hallo</h1>
+      <h2>Über mich</h2>
+      <p>
+        Ich bin Reza Kajabi. Willkommen auf meiner persönlichen Seite. 
+        Hier kannst du mein IT-Ausbildungsberater-Projekt entdecken und 
+        mehr über meinen Weg in die IT erfahren.
+      </p>
+
+      <a href="index1.html" class="go-btn">Los geht!</a>
+      <a href="https://www.redi-school.org/" class="go-btn">ReDI School</a>
+    </div>
+  </section>
+
+</body>
+</html>
